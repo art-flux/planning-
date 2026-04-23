@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Nova House Planning</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .service-detail-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 8rem;
+            align-items: center;
+        }
+        .service-detail-card:nth-child(even) {
+            direction: rtl;
+        }
+        .service-detail-card:nth-child(even) .text {
+            direction: ltr;
+        }
+        .service-img-box {
+            height: 500px;
+            overflow: hidden;
+            position: relative;
+        }
+        .service-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+        .service-detail-card:hover .service-img-box img {
+            transform: scale(1.1);
+        }
+        .service-tag {
+            color: var(--accent-blue);
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="custom-cursor"></div>
+    <div id="cursor-dot"></div>
+
+    <header id="header">
+        <a href="index.html" class="logo">NOVA<span>HOUSE</span></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </header>
+
+    <main style="padding-top: 10rem;">
+        <section class="services-list">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Premium <br>Services</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="service-detail-card" data-aos="fade-up">
+                <div class="service-img-box glass">
+                    <img src="assets/images/mansion.png" alt="House Planning">
+                </div>
+                <div class="text">
+                    <span class="service-tag">Architecture</span>
+                    <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Luxury House Planning</h3>
+                    <p>We create bespoke architectural plans tailored to your lifestyle. Our planning process involves deep analysis of site topography, solar orientation, and structural efficiency to ensure a home that is both beautiful and functional.</p>
+                    <ul style="margin-top: 2rem; list-style: none; color: var(--text-secondary);">
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> Custom Floor Plans</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> Site Analysis & Zoning</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> Interior Layout Design</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail-card" data-aos="fade-up">
+                <div class="service-img-box glass">
+                    <img src="assets/images/hero.png" alt="3D Modeling">
+                </div>
+                <div class="text">
+                    <span class="service-tag">Visualization</span>
+                    <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem;">High-End 3D Modeling</h3>
+                    <p>Experience your future home before it exists. Our ultra-realistic 3D renders and virtual walkthroughs provide a comprehensive view of every room, material, and lighting scenario, allowing for perfect decision-making.</p>
+                    <ul style="margin-top: 2rem; list-style: none; color: var(--text-secondary);">
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> Photorealistic Rendering</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> 360° Virtual Tours</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> Material & Lighting Study</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail-card" data-aos="fade-up">
+                <div class="service-img-box glass">
+                    <img src="assets/images/blueprint.png" alt="Blueprints">
+                </div>
+                <div class="text">
+                    <span class="service-tag">Engineering</span>
+                    <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Precision Blueprints</h3>
+                    <p>The backbone of any luxury project is its technical documentation. We provide detailed structural blueprints, electrical layouts, and plumbing schemes that meet international engineering standards and local regulations.</p>
+                    <ul style="margin-top: 2rem; list-style: none; color: var(--text-secondary);">
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> Structural Engineering</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> MEP Coordination</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check" style="color: var(--accent-blue); margin-right: 10px;"></i> Construction Documentation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">
+            <a href="index.html" class="logo">NOVA<span>HOUSE</span></a>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">© 2026 Nova House Planning. All rights reserved.</p>
+        </div>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-behance"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        const cursor = document.getElementById('custom-cursor');
+        const dot = document.getElementById('cursor-dot');
+
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            dot.style.left = e.clientX + 'px';
+            dot.style.top = e.clientY + 'px';
+        });
+
+        document.querySelectorAll('a, button').forEach(elem => {
+            elem.addEventListener('mouseenter', () => cursor.style.transform = 'scale(2.5)');
+            elem.addEventListener('mouseleave', () => cursor.style.transform = 'scale(1)');
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+    </script>
+</body>
+</html>

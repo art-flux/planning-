@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova House Planning | Precision. Innovation. Luxury.</title>
+    <meta name="description" content="Nova House Planning offers premium civil engineering and architectural design services for luxury modern homes.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="custom-cursor"></div>
+    <div id="cursor-dot"></div>
+
+    <header id="header">
+        <a href="index.html" class="logo">NOVA<span>HOUSE</span></a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-image-bg" style="background-image: url('assets/images/hero.png');"></div>
+            <div class="hero-content">
+                <h1 data-aos="fade-up" data-aos-delay="200">Architectural Excellence <br>Defined.</h1>
+                <p data-aos="fade-up" data-aos-delay="400">Pioneering futuristic house planning and structural engineering for the modern era.</p>
+                <div class="hero-btns" data-aos="fade-up" data-aos-delay="600">
+                    <a href="portfolio.html" class="cta-button">View Portfolio</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-brief">
+            <div class="section-header" data-aos="fade-right">
+                <p class="tagline">The Nova Vision</p>
+                <h2>Engineering <br>Luxury Homes</h2>
+                <div class="line"></div>
+            </div>
+            <div class="content-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                <div class="text" data-aos="fade-up">
+                    <p>At Nova House Planning, we bridge the gap between structural integrity and artistic brilliance. Our team of elite civil engineers and architects specialize in creating spaces that are not just homes, but legacies.</p>
+                    <br>
+                    <p>We utilize state-of-the-art 3D modeling and sustainable engineering practices to ensure every project meets the gold standard of modern living.</p>
+                    <br>
+                    <a href="about.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600; letter-spacing: 1px;">LEARN MORE →</a>
+                </div>
+                <div class="image-box glass" data-aos="zoom-in" style="height: 400px; overflow: hidden;">
+                    <img src="assets/images/mansion.png" alt="Modern Mansion" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </section>
+
+        <section class="services-teaser glass" style="margin: 0 4rem; padding: 6rem;">
+            <div class="section-header" style="text-align: center; margin: 0 auto 4rem;" data-aos="fade-up">
+                <h2>Our Expertise</h2>
+                <p>Advanced solutions for sophisticated clients</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/images/blueprint.png" alt="Planning">
+                    <div class="service-info">
+                        <h3>House Planning</h3>
+                        <p>Strategic layout designs optimizing space and functionality with aesthetic precision.</p>
+                    </div>
+                </div>
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="200">
+                    <img src="assets/images/hero.png" alt="3D Modeling">
+                    <div class="service-info">
+                        <h3>3D Architectural Modeling</h3>
+                        <p>Immersive 3D renders that bring your vision to life before ground is even broken.</p>
+                    </div>
+                </div>
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="300">
+                    <img src="assets/images/blueprint.png" alt="Blueprints">
+                    <div class="service-info">
+                        <h3>Engineering Blueprints</h3>
+                        <p>High-precision technical documentation and structural analysis for guaranteed stability.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">
+            <a href="index.html" class="logo">NOVA<span>HOUSE</span></a>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">© 2026 Nova House Planning. All rights reserved.</p>
+        </div>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-behance"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-out-cubic'
+        });
+
+        // Custom Cursor Logic
+        const cursor = document.getElementById('custom-cursor');
+        const dot = document.getElementById('cursor-dot');
+
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            dot.style.left = e.clientX + 'px';
+            dot.style.top = e.clientY + 'px';
+        });
+
+        document.querySelectorAll('a, button').forEach(elem => {
+            elem.addEventListener('mouseenter', () => cursor.style.transform = 'scale(2.5)');
+            elem.addEventListener('mouseleave', () => cursor.style.transform = 'scale(1)');
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
